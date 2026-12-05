@@ -11,7 +11,7 @@
  *    Copy the Web app URL and paste it into site.js as FORM_ENDPOINT.
  */
 const OLD_SHEET_ID = "1whDOrv2je3rJJuOl6iCIeWxx1sWlDwUPWWhi5dekNNk";
-const NOTIFY_EMAIL = "admin@tamiko.club";
+const NOTIFY_EMAIL = "support@tamiko.club";
 
 const TABS = {
   waitlist: ["Received at", "Name", "Phone", "Email", "Area", "Interests", "Brands", "Source"],
