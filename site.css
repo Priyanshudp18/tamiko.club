@@ -270,3 +270,6 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 /* compact page heroes with an image */
 .page-hero .grid-2 .art { max-width: 440px; margin-left: auto; }
 @media (max-width: 960px) { .page-hero .grid-2 .art { max-width: 100%; margin-left: 0; } }
+
+/* keep the brand name lowercase inside uppercase labels */
+.tk { text-transform: none; }

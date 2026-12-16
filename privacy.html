@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tamiko Privacy Policy</title>
+<title>tamiko Privacy Policy</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="How Tamiko collects, uses and protects your personal data, and how to reach our Grievance Officer.">
+<meta name="description" content="How tamiko collects, uses and protects your personal data, and how to reach our Grievance Officer.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://tamiko.club/privacy">
-<meta property="og:site_name" content="Tamiko">
+<meta property="og:site_name" content="tamiko">
 <meta property="og:locale" content="en_IN">
 <meta property="og:url" content="https://tamiko.club/privacy">
-<meta property="og:title" content="Tamiko Privacy Policy">
-<meta property="og:description" content="How Tamiko collects, uses and protects your personal data, and how to reach our Grievance Officer.">
+<meta property="og:title" content="tamiko Privacy Policy">
+<meta property="og:description" content="How tamiko collects, uses and protects your personal data, and how to reach our Grievance Officer.">
 <meta property="og:image" content="https://tamiko.club/images/og-image.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Tamiko Privacy Policy">
-<meta name="twitter:description" content="How Tamiko collects, uses and protects your personal data, and how to reach our Grievance Officer.">
+<meta name="twitter:title" content="tamiko Privacy Policy">
+<meta name="twitter:description" content="How tamiko collects, uses and protects your personal data, and how to reach our Grievance Officer.">
 <meta name="twitter:image" content="https://tamiko.club/images/og-image.jpg">
 
 <meta name="theme-color" content="#FBF8FA">
@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="site.css?v=7fc0116e">
+<link rel="stylesheet" href="site.css?v=7ef41fc9">
 <style>
 .legal-grid { display: grid; grid-template-columns: 240px 1fr; gap: clamp(32px, 6vw, 80px); padding-block: 8px 110px; align-items: start; }
 .toc { position: sticky; top: 100px; display: grid; gap: 4px; font-size: .92rem; }
@@ -43,15 +43,22 @@
 .back { display: inline-flex; margin-top: 28px; color: var(--muted); text-decoration: none; font-weight: 600; }
 .back:hover { color: var(--rose); }
 @media (max-width: 860px) { .legal-grid { grid-template-columns: 1fr; } .toc { position: static; } }
+.prose h3 { font-weight: 700; font-size: 1.08rem; margin: 30px 0 8px; scroll-margin-top: 100px; color: var(--ink); }
+.prose h2 + h3 { margin-top: 14px; }
+.toc { max-height: calc(100vh - 130px); overflow: auto; }
+.griev ul { list-style: none; padding: 0; gap: 4px; }
+.prose table { border-collapse: collapse; width: 100%; font-size: .95rem; display: block; overflow-x: auto; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+@media (max-width: 860px) { .toc { max-height: 240px; border: 1px solid var(--line); border-radius: 14px; padding: 14px; background: #fff; } }
 </style>
 </head>
 <body>
 <header class="site-head">
   <div class="wrap head-row">
-    <a class="wordmark" href="/" aria-label="Tamiko home"><img src="logo.svg" alt="Tamiko" width="119" height="29"></a>
-    <nav class="nav" id="nav" aria-label="Primary"><a href="/how-it-works">How it works</a><a href="/experts">Our experts</a><a href="/brands">For brands</a><a href="/faq">FAQ</a><a class="nav-join" href="/join">Join the Tamiko Club</a></nav>
+    <a class="wordmark" href="/" aria-label="tamiko home"><img src="logo.svg" alt="tamiko" width="119" height="29"></a>
+    <nav class="nav" id="nav" aria-label="Primary"><a href="/how-it-works">How it works</a><a href="/experts">Our experts</a><a href="/brands">For brands</a><a href="/faq">FAQ</a><a class="nav-join" href="/join">Join the tamiko Club</a></nav>
     <a class="btn btn-line btn-sm" href="/app/#/home">Open App</a>
-    <a class="btn btn-primary btn-sm" href="/join">Join the Tamiko Club</a>
+    <a class="btn btn-primary btn-sm" href="/join">Join the tamiko Club</a>
     <button class="menu-btn" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span></button>
   </div>
 </header>
@@ -61,103 +68,547 @@
 <section><div class="wrap legal-grid">
       <nav class="toc" aria-label="On this page">
         <p>On this page</p>
-        <a href="#who">Who we are</a>
-        <a href="#collect">What we collect</a>
-        <a href="#use">How we use it</a>
-        <a href="#feedback">Ratings &amp; feedback</a>
-        <a href="#share">Who we share it with</a>
-        <a href="#store">Where we store it</a>
-        <a href="#keep">How long we keep it</a>
-        <a href="#rights">Your rights</a>
-        <a href="#security">Security</a>
-        <a href="#cookies">Cookies</a>
-        <a href="#children">Children</a>
-        <a href="#changes">Changes</a>
-        <a href="#grievance">Grievance Officer</a>
+        <a href="#introduction">1. Introduction</a>
+        <a href="#definitions">2. Definitions</a>
+        <a href="#scope">3. Scope</a>
+        <a href="#notice-and-consent">4. Notice and consent</a>
+        <a href="#personal-data-we-collect">5. Personal data we collect</a>
+        <a href="#why-we-use-your-personal-data">6. Why we use your personal data</a>
+        <a href="#home-trials-try-with-expert">7. Home trials (Try with Expert)</a>
+        <a href="#feedback-reviews-and-brand-insight-reports">8. Feedback, reviews and brand insight reports</a>
+        <a href="#recommendations-and-automated-decisions">9. Recommendations and automated decisions</a>
+        <a href="#who-we-share-your-personal-data-with">10. Who we share your personal data with</a>
+        <a href="#service-providers-and-sdks">11. Service providers and SDKs</a>
+        <a href="#cookies-and-tracking-technologies">12. Cookies and tracking technologies</a>
+        <a href="#marketing-communications">13. Marketing communications</a>
+        <a href="#payment-information">14. Payment information</a>
+        <a href="#where-your-data-is-stored-and-transfers-outside-india">15. Where your data is stored and transfers outside India</a>
+        <a href="#how-long-we-keep-your-data">16. How long we keep your data</a>
+        <a href="#how-we-protect-your-data">17. How we protect your data</a>
+        <a href="#personal-data-breaches">18. Personal data breaches</a>
+        <a href="#your-rights">19. Your rights</a>
+        <a href="#how-to-use-your-rights">20. How to use your rights</a>
+        <a href="#withdrawing-consent">21. Withdrawing consent</a>
+        <a href="#nominee">22. Nominee</a>
+        <a href="#deleting-your-account">23. Deleting your Account</a>
+        <a href="#children">24. Children</a>
+        <a href="#your-duties">25. Your duties</a>
+        <a href="#brand-partners-experts-and-delivery-partners">26. Brand partners, Experts and Delivery Partners</a>
+        <a href="#job-applicants">27. Job applicants</a>
+        <a href="#third-party-links-and-services">28. Third-party links and services</a>
+        <a href="#changes-to-this-policy">29. Changes to this policy</a>
+        <a href="#grievance-officer-and-contact">30. Grievance Officer and contact</a>
       </nav>
 
       <article class="prose">
-        <h2 id="who">Who we are</h2>
-        <p>Tamiko Technologies Private Limited ("Tamiko", "we", "us") runs tamiko.club, the Tamiko App and web app, and a try‑before‑you‑buy service for beauty and personal care. You can try products three ways: with a Tamiko BPC expert at home, with a sample delivered to you, or by buying the full size directly. This policy explains what personal data we collect, why we collect it, and the choices you have.</p>
-        <p>Under the Digital Personal Data Protection Act, 2023 and the rules made under it, Tamiko Technologies Private Limited is the Data Fiduciary for the personal data described here.</p>
-
-        <h2 id="collect">What we collect</h2>
-        <p>We collect only what we need to run the service.</p>
-        <ul>
-          <li><strong>Account and Tamiko Club details:</strong> your name, mobile number, email (if you give it), area and the categories or brands you're interested in.</li>
-          <li><strong>Orders and bookings:</strong> your delivery address, expert‑trial slots, the samples and products you order, try and buy, and your points and Tamiko Cash balance.</li>
-          <li><strong>Beauty preferences you share:</strong> such as skin type, shade, scent preferences, or a sensitivity you tell us about so we can suggest suitable products. These are optional; you can use Tamiko without them.</li>
-          <li><strong>Ratings and feedback:</strong> the ratings and answers you give after an expert trial or a sample, including your rating of your Tamiko expert.</li>
-          <li><strong>Payment information:</strong> payments are handled by our payment partners. We receive confirmation of the payment and limited details such as a UPI reference or the last four digits of a card. We never store full card numbers or UPI PINs.</li>
-          <li><strong>Location:</strong> your address, and your device location if you allow it, to check whether we deliver to you and to route your order.</li>
-          <li><strong>Usage and device data:</strong> basic technical information such as device type, app version, browser and pages visited, used to keep the service working and improve it.</li>
-          <li><strong>Messages:</strong> anything you send us by email, phone, WhatsApp or in‑app chat.</li>
-        </ul>
-
-        <h2 id="use">How we use it</h2>
-        <ul>
-          <li>To create and run your account and Tamiko Club membership.</li>
-          <li>To deliver samples and orders, schedule expert trials, and send confirmations, reminders and live order updates.</li>
-          <li>To take payment, issue tax invoices, and credit or redeem points and Tamiko Cash.</li>
-          <li>To handle questions, cancellations, returns, refunds and complaints.</li>
-          <li>To keep customers, experts and riders safe, and to prevent fraud or misuse of offers and points.</li>
-          <li>To recommend products and improve our selection and service, using aggregated or de‑identified information where possible.</li>
-          <li>To send offers and updates, only if you've agreed. You can opt out at any time.</li>
-        </ul>
-        <p>We process your data on the basis of the consent you give when you sign up, order or book, and for legitimate uses permitted by law, such as meeting tax, accounting and legal obligations.</p>
-
-        <h2 id="feedback">Ratings &amp; feedback</h2>
-        <p>Brands use Tamiko to learn how real people respond to their products. When you rate a product or answer feedback questions, we combine your answers with other customers' and share them with the brand as insight reports. These reports don't include your name, phone number, email or address. A short written comment may be quoted without your name. Your rating of your Tamiko expert is used only inside Tamiko to improve our service. Giving feedback is optional; it earns you points but is never a condition of buying.</p>
-
-        <h2 id="share">Who we share it with</h2>
-        <p>We never sell your personal data. We share it only where needed to run the service:</p>
-        <ul>
-          <li><strong>Your Tamiko expert or delivery rider</strong>, who receives your name, address, slot and order so they can reach you.</li>
-          <li><strong>Service providers</strong> who help us operate, such as cloud hosting, messaging, maps, payment processing and analytics, under contracts that require them to protect your data and use it only on our instructions.</li>
-          <li><strong>Brands</strong>, only as de‑identified or aggregated insights, as described above, unless you specifically agree otherwise.</li>
-          <li><strong>Authorities</strong>, where the law requires it.</li>
-        </ul>
-
-        <h2 id="store">Where we store it</h2>
-        <p>Your data is stored on secure cloud servers located in India (Mumbai region). Some service providers may process limited data outside India, only as permitted by Indian law.</p>
-
-        <h2 id="keep">How long we keep it</h2>
-        <p>We keep your account data for as long as your account is active. If you delete your account, we remove or anonymise your personal data within a reasonable time, except order, payment and invoice records that tax and accounting laws require us to keep. Tamiko Club sign‑up details are kept until you ask us to remove them or for a reasonable time after we open in your area.</p>
-
-        <h2 id="rights">Your rights</h2>
-        <p>Under Indian data protection law you can:</p>
-        <ul>
-          <li>Ask for a summary of the personal data we hold about you and how we use it.</li>
-          <li>Ask us to correct, complete or update it.</li>
-          <li>Ask us to erase it, unless we need to keep it for a legal reason.</li>
-          <li>Withdraw your consent at any time. This won't affect anything we did before, but we may not be able to provide the service without some data.</li>
-          <li>Nominate someone to exercise these rights on your behalf in case of death or incapacity.</li>
-          <li>Raise a grievance with our Grievance Officer and, if you're not satisfied, with the Data Protection Board of India.</li>
-        </ul>
-        <p>To use any of these rights, email <a href="mailto:support@tamiko.club">support@tamiko.club</a>. We may ask you to confirm your identity first.</p>
-
-        <h2 id="security">Security</h2>
-        <p>We use reasonable technical and organisational safeguards, including encrypted connections, access controls and limited, need‑to‑know access for staff, experts and riders. No system is perfectly secure, so if we become aware of a breach that affects you, we'll inform you and the relevant authorities as required by law.</p>
-
-        <h2 id="cookies">Cookies</h2>
-        <p>tamiko.club and the web app use only what's needed to work, such as keeping you signed in and remembering your cart, and, if enabled, basic analytics to understand visits. You can block or clear cookies in your browser settings.</p>
-
-        <h2 id="children">Children</h2>
-        <p>Tamiko is meant for adults. We don't knowingly collect personal data from anyone under 18. If you believe a child has shared data with us, please contact us and we'll delete it.</p>
-
-        <h2 id="changes">Changes to this policy</h2>
-        <p>We may update this policy as the service grows. We'll change the date at the top and, for significant changes, let you know in the app, by email or by message.</p>
-
-        <h2 id="grievance">Grievance Officer</h2>
-        <p>In line with the Information Technology Act, 2000 and the rules under it, the Consumer Protection (E‑Commerce) Rules, 2020 and the Digital Personal Data Protection Act, 2023, our Grievance Officer is:</p>
-        <div class="note-box griev">
-          <p style="margin:0 0 6px"><strong>Priyanshu Jain</strong><br>Co‑Founder &amp; Grievance Officer</p>
-          <p style="margin:0">Tamiko Technologies Private Limited<br>3rd Floor, Landmark Cyber Park, Sector 67, Gurugram, Haryana 122002<br>
-          Email: <a href="mailto:support@tamiko.club">support@tamiko.club</a><br>
-          Phone: <a href="tel:+918287790134">+91 82877 90134</a> (Monday to Saturday, 10 am to 7 pm)<br>
-          CIN: U47912HR2026PTC152190 · GSTIN: 06AANCT7684D1ZW</p>
-          <p style="margin:10px 0 0">We acknowledge every complaint within 48 hours and resolve it within one month of receiving it.</p>
-        </div>
+<h2 id="introduction">1. Introduction</h2>
+<p><strong>1.1</strong> This Privacy Policy explains how <strong>Tamiko Technologies Private Limited</strong> (CIN <strong>U47912HR2026PTC152190</strong>, GSTIN <strong>06AANCT7684D1ZW</strong>), with its office at 3rd Floor, Landmark Cyber Park, Sector 67, Gurugram, Haryana 122002 (“<strong>tamiko</strong>”, “<strong>we</strong>”, “<strong>us</strong>”, “<strong>our</strong>”), collects, uses, shares, stores and protects your personal data when you use the website <strong>tamiko.club</strong>, the tamiko mobile apps, our official WhatsApp and social media channels, and our services (together, the “<strong>Platform</strong>”).</p>
+<p><strong>1.2</strong> Your trust matters to us. We collect only what we need, use it only for the purposes described here, and <strong>never sell your personal data</strong>.</p>
+<p><strong>1.3</strong> This policy is published under the Information Technology Act, 2000 and the rules made under it, including the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011; the <strong>Digital Personal Data Protection Act, 2023</strong> (“<strong>DPDP Act</strong>”) and the Digital Personal Data Protection Rules, 2025; and the Consumer Protection (E-Commerce) Rules, 2020.</p>
+<p><strong>1.4</strong> This policy should be read with our <strong>Terms and Conditions</strong>. Words defined in the Terms have the same meaning here.</p>
+<h2 id="definitions">2. Definitions</h2>
+<ul>
+<li><strong>“Personal data”</strong> means any data about an individual who is identifiable by or in relation to that data.</li>
+<li><strong>“Processing”</strong> means any operation on personal data, such as collection, recording, storage, use, sharing, alignment, combination, erasure or destruction.</li>
+<li><strong>“Data Principal”</strong> or <strong>“you”</strong> means the individual to whom the personal data relates.</li>
+<li><strong>“Data Fiduciary”</strong> means the entity that decides the purpose and means of processing. For the processing described here, <strong>tamiko is the Data Fiduciary</strong>.</li>
+<li><strong>“Data Processor”</strong> means a person who processes personal data on tamiko’s behalf, such as a cloud host or messaging provider.</li>
+<li><strong>“Consent Manager”</strong> means a person registered with the Data Protection Board of India who lets you give, manage, review and withdraw consent through an accessible platform.</li>
+<li><strong>“De-identified data”</strong> means data from which your identity cannot reasonably be worked out.</li>
+<li><strong>“Board”</strong> means the Data Protection Board of India.</li>
+</ul>
+<h2 id="scope">3. Scope</h2>
+<p><strong>3.1</strong> This policy applies to personal data of customers and visitors who:</p>
+<ul>
+<li>browse the Platform;</li>
+<li>join our waitlist, tamiko Club or updates, or fill in a sign-up form at an event, pop-up or advertisement;</li>
+<li>book a <strong>Try with Expert</strong> home trial, order <strong>Try with Sample</strong>, or <strong>Buy Direct</strong>;</li>
+<li>give feedback, ratings or reviews, or join <strong>tamiko Creators</strong>;</li>
+<li>contact us by WhatsApp, email, phone or social media.</li>
+</ul>
+<p><strong>3.2</strong> Separate notices apply to Brands, Experts, Delivery Partners and job applicants for data processed in those relationships (see sections 26 and 27).</p>
+<p><strong>3.3</strong> This policy does not apply to third-party websites, apps or services linked from the Platform, which have their own privacy policies.</p>
+<h2 id="notice-and-consent">4. Notice and consent</h2>
+<p><strong>4.1</strong> This policy is our notice to you under Section 5 of the DPDP Act. It tells you what personal data we process, why, and how you can use your rights and complain.</p>
+<p><strong>4.2</strong> Where we rely on your <strong>consent</strong>, we ask for it in a clear, specific and separate way, through an affirmative action such as tapping a button or ticking a box. We ask for <strong>separate consent</strong> for promotional messages, precise location, personalised advertising, and any sharing of your identity with a Brand.</p>
+<p><strong>4.3</strong> You can <strong>withdraw consent at any time</strong>, as easily as you gave it (section 21).</p>
+<p><strong>4.4</strong> We may process personal data without fresh consent for <strong>legitimate uses</strong> allowed under Section 7 of the DPDP Act, including where you have voluntarily given us data for a specific purpose (for example, your address to deliver an Order) and have not said you do not consent to its use; to comply with law, a court order or a lawful request from a government authority; and to respond to a medical emergency or threat to life or safety.</p>
+<p><strong>4.5</strong> When registered Consent Managers become available, you may also give, manage and withdraw consent to tamiko through one of them.</p>
+<p><strong>4.6</strong> This policy is available in English. You can ask for it in any language listed in the Eighth Schedule to the Constitution of India by writing to <a href="mailto:support@tamiko.club">support@tamiko.club</a>.</p>
+<h2 id="personal-data-we-collect">5. Personal data we collect</h2>
+<p><strong>5.1</strong> <strong>Data you give us</strong></p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Examples</th>
+<th>Required?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identity and contact</td>
+<td>Name, mobile number, email</td>
+<td>Mobile number required; others optional</td>
+</tr>
+<tr>
+<td>Profile</td>
+<td>Date of birth, gender, profile photo</td>
+<td>Optional</td>
+</tr>
+<tr>
+<td>Addresses</td>
+<td>Delivery and visit addresses, landmark, society or building name, PIN code</td>
+<td>Required for Orders and Bookings</td>
+</tr>
+<tr>
+<td>Beauty profile</td>
+<td>Skin type, skin tone, hair type, concerns, preferred shades, fragrance families, favourite brands, budget range</td>
+<td>Optional</td>
+</tr>
+<tr>
+<td>Sensitivities</td>
+<td>Allergies, sensitivities, or skin and scalp conditions you choose to share, and pregnancy if you mention it during a trial</td>
+<td>Optional</td>
+</tr>
+<tr>
+<td>Orders and Bookings</td>
+<td>Products bought, samples ordered, slots booked, preferences for a trial, cancellations, returns</td>
+<td>Required for the service</td>
+</tr>
+<tr>
+<td>Feedback and content</td>
+<td>Product ratings, Expert and experience ratings, sample feedback, written reviews, photos, videos, reel links</td>
+<td>Optional</td>
+</tr>
+<tr>
+<td>Support</td>
+<td>Messages, emails, call recordings, complaints and the details you share in them</td>
+<td>As needed</td>
+</tr>
+<tr>
+<td>Forms and events</td>
+<td>Details you enter on waitlists, event sign-ups, contests or advertisement lead forms</td>
+<td>Optional</td>
+</tr>
+</tbody>
+</table>
+<p><strong>5.2</strong> <strong>Data collected during a home trial:</strong> visit time and address, products tried, what you liked or did not like, shades matched, Expert notes, and any purchase made (see section 7).</p>
+<p><strong>5.3</strong> <strong>Data collected automatically</strong></p>
+<ul>
+<li><strong>Device data:</strong> device model, operating system, app version, language, device and advertising identifiers.</li>
+<li><strong>Log data:</strong> IP address, date and time of access, pages and screens viewed, referring site, crash logs and performance data.</li>
+<li><strong>Usage data:</strong> searches, products viewed, items added to the cart, clicks, and time spent on features.</li>
+<li><strong>Location:</strong> precise location from your device <strong>only if you allow it</strong>, to check serviceability and help Delivery Partners and Experts reach you; and approximate location from your IP address or PIN code.</li>
+<li><strong>Cookies and similar technologies:</strong> see section 12.</li>
+</ul>
+<p><strong>5.4</strong> <strong>Data from third parties</strong></p>
+<ul>
+<li><strong>Payment gateways:</strong> payment status, transaction reference, payment method type and refund status.</li>
+<li><strong>Delivery and logistics partners:</strong> delivery status, proof of delivery and delivery issues.</li>
+<li><strong>Advertising platforms:</strong> campaign and ad interaction data, and details you submit through an ad lead form.</li>
+<li><strong>Other users:</strong> if someone places an Order or Booking for you, they may give us your name, phone number and address.</li>
+</ul>
+<p><strong>5.5</strong> <strong>What we do not collect:</strong> we do not collect or store your full card number, CVV, UPI PIN or net-banking password. We do not ask for Aadhaar or other government ID from customers. We do not ask about your religion, caste, political views, sexual orientation or finances.</p>
+<p><strong>5.6</strong> <strong>Beauty profile and sensitivities.</strong> Some of this information, such as allergies or skin conditions, can be personal. Sharing it is <strong>optional</strong>. We use it only to recommend suitable products and keep your trial safe, we limit internal access to it, and we never sell it or use it for advertising on other platforms.</p>
+<h2 id="why-we-use-your-personal-data">6. Why we use your personal data</h2>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Data used</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Create and secure your Account, and log you in by OTP</td>
+<td>Mobile number, name, device data</td>
+<td>Voluntarily provided for the service (legitimate use)</td>
+</tr>
+<tr>
+<td>Process Buy Direct and sample Orders</td>
+<td>Contact, address, Order, payment status</td>
+<td>Voluntarily provided for the service</td>
+</tr>
+<tr>
+<td>Book and run home trials</td>
+<td>Contact, address, slot, beauty profile, sensitivities</td>
+<td>Voluntarily provided; consent for optional profile data</td>
+</tr>
+<tr>
+<td>Deliver Orders and share live status</td>
+<td>Address, phone, location (if allowed)</td>
+<td>Voluntarily provided; consent for precise location</td>
+</tr>
+<tr>
+<td>Payments, refunds, Points and tamiko Cash</td>
+<td>Order, payment and rewards data</td>
+<td>Voluntarily provided for the service</td>
+</tr>
+<tr>
+<td>Customer support, returns and grievances</td>
+<td>Contact, Order, support messages, call recordings</td>
+<td>Voluntarily provided; legal obligation</td>
+</tr>
+<tr>
+<td>Personalised product and sample recommendations</td>
+<td>Beauty profile, Order history, feedback, usage</td>
+<td>Consent</td>
+</tr>
+<tr>
+<td>Publish reviews and ratings</td>
+<td>Reviews, display name</td>
+<td>Consent</td>
+</tr>
+<tr>
+<td>Create de-identified brand insight reports</td>
+<td>Feedback and ratings, made de-identified</td>
+<td>Consent given when you submit feedback</td>
+</tr>
+<tr>
+<td>Analytics, bug fixing and improving the Platform</td>
+<td>Device, log and usage data</td>
+<td>Consent (through cookie and app settings)</td>
+</tr>
+<tr>
+<td>Promotional messages</td>
+<td>Contact details, preferences</td>
+<td>Consent</td>
+</tr>
+<tr>
+<td>Ads on other platforms and measuring them</td>
+<td>Advertising IDs, cookies, hashed contact data</td>
+<td>Consent</td>
+</tr>
+<tr>
+<td>Preventing fraud and misuse, and keeping people safe</td>
+<td>Account, device, Order and payment data</td>
+<td>Legitimate use (law, safety)</td>
+</tr>
+<tr>
+<td>Meeting legal, tax and accounting duties</td>
+<td>Invoices, transactions, support records</td>
+<td>Legal obligation</td>
+</tr>
+<tr>
+<td>Mergers, acquisitions or business transfers</td>
+<td>Relevant records</td>
+<td>As permitted by law, with equal protection</td>
+</tr>
+</tbody>
+</table>
+<p>We will not use your personal data for a purpose that is not compatible with these purposes without telling you and, where needed, asking for your consent.</p>
+<h2 id="home-trials-try-with-expert">7. Home trials (Try with Expert)</h2>
+<p><strong>7.1</strong> When you book a home trial, we share your <strong>name, mobile number, visit address and landmark, slot, and the products or categories you want to try</strong> with the assigned Expert, only so they can reach you and run the trial. Where relevant, we also share the allergies or sensitivities you told us about, to keep you safe.</p>
+<p><strong>7.2</strong> The Expert may record which products you tried, your shades, what you liked, and any purchase. This helps us follow up, improve recommendations and create de-identified insights.</p>
+<p><strong>7.3</strong> Experts <strong>do not take photos or videos of you or your home</strong>, unless you ask for or agree to it.</p>
+<p><strong>7.4</strong> Experts can see your details only for the duration needed for the visit, through tamiko’s systems or briefing. They are bound by confidentiality and are not allowed to save, share or use your details for any other purpose, or contact you outside the Platform. Please report any misuse to <a href="mailto:support@tamiko.club">support@tamiko.club</a>.</p>
+<h2 id="feedback-reviews-and-brand-insight-reports">8. Feedback, reviews and brand insight reports</h2>
+<p><strong>8.1</strong> <strong>Public reviews.</strong> Reviews and ratings you post may appear on the Platform with your first name or display name. They are moderated before publication.</p>
+<p><strong>8.2</strong> <strong>Brand insight reports.</strong> Brands want to understand how real customers experience their products. We combine trial and sample feedback into <strong>aggregated, de-identified reports</strong>, for example, “68% of trial customers in a city rated this fragrance’s longevity 4 or above”.</p>
+<p><strong>8.3</strong> <strong>What Brands receive:</strong> aggregated ratings, trends, broad customer segments (such as an age band or area of the city, only where the group is large enough that no one can be identified), and de-identified comments.</p>
+<p><strong>8.4</strong> <strong>What Brands never receive without your separate, explicit consent:</strong> your name, phone number, email, address, photos, or any data that could identify you.</p>
+<p><strong>8.5</strong> If a Brand wants to contact you, for example for a launch or product study, we will ask you first. If you say yes, we will share only what you agree to.</p>
+<h2 id="recommendations-and-automated-decisions">9. Recommendations and automated decisions</h2>
+<p><strong>9.1</strong> We use your beauty profile, Order history, feedback and usage to recommend products, shades and samples. You can edit or clear your beauty profile at any time in the app.</p>
+<p><strong>9.2</strong> We use automated checks to detect fraud and misuse, for example to decide whether Pay on Delivery is available for an Order. If you think an automated decision about you is wrong, contact us and a person will review it.</p>
+<p><strong>9.3</strong> We do not make decisions that have a legal or similarly significant effect on you based only on automated processing.</p>
+<h2 id="who-we-share-your-personal-data-with">10. Who we share your personal data with</h2>
+<p><strong>10.1</strong> We <strong>do not sell, rent or trade</strong> your personal data. We share it only as needed for the purposes in section 6, and only what is needed.</p>
+<table>
+<thead>
+<tr>
+<th>Recipient</th>
+<th>What is shared</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BPC Experts</td>
+<td>Name, phone, visit address, slot, trial preferences, sensitivities you shared</td>
+<td>To run your home trial</td>
+</tr>
+<tr>
+<td>Delivery Partners and logistics partners</td>
+<td>Name, phone, delivery address, Order details</td>
+<td>To deliver Orders and pick up returns</td>
+</tr>
+<tr>
+<td>Payment gateways and banks</td>
+<td>Order amount, transaction details, contact details</td>
+<td>To process payments and refunds</td>
+</tr>
+<tr>
+<td>Technology and service providers (section 11)</td>
+<td>Data needed for their service</td>
+<td>Hosting, messaging, analytics, support tools</td>
+</tr>
+<tr>
+<td>Advertising partners</td>
+<td>Advertising IDs, cookies, hashed contact data (only with consent)</td>
+<td>To show and measure tamiko ads</td>
+</tr>
+<tr>
+<td>Brands</td>
+<td>Aggregated, de-identified insight reports only, unless you give separate consent</td>
+<td>To help Brands improve products</td>
+</tr>
+<tr>
+<td>Professional advisers</td>
+<td>Data relevant to the matter</td>
+<td>Legal, audit, tax and accounting advice, under confidentiality</td>
+</tr>
+<tr>
+<td>Government, regulators, courts and law enforcement</td>
+<td>Data requested under law</td>
+<td>To comply with law, court orders or lawful requests, or to protect rights and safety</td>
+</tr>
+<tr>
+<td>Buyer or successor</td>
+<td>Relevant records</td>
+<td>In a merger, acquisition, restructuring or sale of assets, subject to the same protections</td>
+</tr>
+</tbody>
+</table>
+<p><strong>10.2</strong> Every Data Processor we use is bound by a contract that requires it to process personal data only on our instructions, keep it confidential and secure, and delete or return it when the service ends.</p>
+<h2 id="service-providers-and-sdks">11. Service providers and SDKs</h2>
+<p>We use trusted service providers and software development kits (SDKs) to run the Platform. The categories and examples are below; the list may change as our services grow.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Examples</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cloud hosting and storage</td>
+<td>Amazon Web Services (Asia Pacific – Mumbai region, ap-south-1)</td>
+<td>Hosting the app, website, databases and backups</td>
+</tr>
+<tr>
+<td>Email and productivity</td>
+<td>Google Workspace</td>
+<td>Business email and internal tools</td>
+</tr>
+<tr>
+<td>Payments</td>
+<td>RBI-authorised payment gateway partners</td>
+<td>Online payments and refunds</td>
+</tr>
+<tr>
+<td>Login and messaging</td>
+<td>SMS and OTP providers, WhatsApp Business (Meta), email delivery services, push-notification services</td>
+<td>OTP login, Order updates and support</td>
+</tr>
+<tr>
+<td>Analytics and crash reporting</td>
+<td>Google Analytics for Firebase, Firebase Crashlytics or similar</td>
+<td>Understanding usage and fixing errors</td>
+</tr>
+<tr>
+<td>Advertising and measurement</td>
+<td>Meta (Facebook and Instagram) Pixel and SDK, Google Ads</td>
+<td>Showing and measuring tamiko ads, with consent</td>
+</tr>
+<tr>
+<td>Maps and location</td>
+<td>Map and geolocation services</td>
+<td>Address search, serviceability and live tracking</td>
+</tr>
+<tr>
+<td>App distribution</td>
+<td>Google Play, Apple App Store</td>
+<td>Distributing and updating the app</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cookies-and-tracking-technologies">12. Cookies and tracking technologies</h2>
+<p><strong>12.1</strong> Cookies are small files stored on your browser or device. Apps use similar technologies such as SDKs, device identifiers and local storage. We and our partners use them as follows:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What it does</th>
+<th>Can you turn it off?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strictly necessary</td>
+<td>Keeps you logged in, remembers your cart and keeps the Platform secure</td>
+<td>No, the Platform needs these to work</td>
+</tr>
+<tr>
+<td>Functional</td>
+<td>Remembers your area, preferences and settings</td>
+<td>Yes, but some features may not work</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>Measures how the Platform is used so we can improve it</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Advertising</td>
+<td>Shows you relevant tamiko ads on other platforms and measures them</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>12.2</strong> <strong>Your choices:</strong> you can block or delete cookies in your browser settings; reset or limit your advertising ID in your phone settings; turn off location and notification access in your phone settings; and manage tracking choices in the app where offered.</p>
+<p><strong>12.3</strong> Some browsers send “Do Not Track” signals. Because there is no common standard for these signals, the Platform does not currently respond to them; use the choices in 12.2 instead.</p>
+<h2 id="marketing-communications">13. Marketing communications</h2>
+<p><strong>13.1</strong> With your consent, we may send you offers, launches, beauty tips and updates by WhatsApp, SMS, email, push notification or call.</p>
+<p><strong>13.2</strong> You can stop promotional messages at any time by:</p>
+<ul>
+<li>replying <strong>STOP</strong> on WhatsApp or SMS;</li>
+<li>tapping <strong>unsubscribe</strong> in any email;</li>
+<li>turning off promotional notifications in the app or in your phone settings;</li>
+<li>writing to <a href="mailto:support@tamiko.club">support@tamiko.club</a>.</li>
+</ul>
+<p><strong>13.3</strong> We respect the National Customer Preference Register (DND) for promotional calls and SMS.</p>
+<p><strong>13.4</strong> You will still receive <strong>transactional messages</strong>, such as OTPs, Order and Booking updates, delivery alerts, refund notices and important changes to our Terms or this policy.</p>
+<h2 id="payment-information">14. Payment information</h2>
+<p><strong>14.1</strong> Online payments are handled by RBI-authorised payment gateway partners that follow the security standards that apply to them, such as PCI-DSS.</p>
+<p><strong>14.2</strong> tamiko <strong>does not see or store</strong> your full card number, CVV, UPI PIN or net-banking password. We receive only the information needed to confirm and reconcile payments, such as the transaction reference, amount, status and payment method type.</p>
+<p><strong>14.3</strong> If you choose to save a card for faster checkout, it is saved as a token by the payment gateway or your card network, in line with RBI’s tokenisation rules, and not by tamiko.</p>
+<h2 id="where-your-data-is-stored-and-transfers-outside-india">15. Where your data is stored and transfers outside India</h2>
+<p><strong>15.1</strong> Your personal data is stored on secure servers <strong>in India</strong>, with Amazon Web Services in its <strong>Asia Pacific (Mumbai) region (ap-south-1)</strong>.</p>
+<p><strong>15.2</strong> Some service providers, such as email, analytics, messaging or advertising partners, may process data in other countries. Where this happens, we transfer data only as permitted under the DPDP Act, including any restriction on transfers to specific countries notified by the Government of India, and only to providers bound by contractual protections.</p>
+<h2 id="how-long-we-keep-your-data">16. How long we keep your data</h2>
+<p><strong>16.1</strong> We keep personal data only for as long as needed for the purposes in this policy, or as required by law. After that, we delete it or make it de-identified.</p>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>How long we keep it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Account and profile data</td>
+<td>While your Account is active; deleted or de-identified after you delete your Account, except data we must keep by law</td>
+</tr>
+<tr>
+<td>Beauty profile and sensitivities</td>
+<td>While your Account is active, or until you clear them in the app</td>
+</tr>
+<tr>
+<td>Order, payment, invoice and refund records</td>
+<td>As required by tax, GST and company laws, generally up to <strong>8 years</strong></td>
+</tr>
+<tr>
+<td>Home-trial records</td>
+<td>Up to 3 years after the visit, then de-identified</td>
+</tr>
+<tr>
+<td>Support conversations, call recordings and grievances</td>
+<td>Up to 3 years after closure</td>
+</tr>
+<tr>
+<td>Reviews</td>
+<td>Until you delete them or your Account</td>
+</tr>
+<tr>
+<td>Device, log and analytics data</td>
+<td>Up to 2 years, unless needed longer for security or legal reasons</td>
+</tr>
+<tr>
+<td>Traffic and log data needed for security</td>
+<td>At least 1 year, as required by law</td>
+</tr>
+<tr>
+<td>Marketing preferences and consent records</td>
+<td>As long as needed to prove your choices, and as required by law</td>
+</tr>
+<tr>
+<td>De-identified and aggregated data</td>
+<td>May be kept longer, as it no longer identifies you</td>
+</tr>
+</tbody>
+</table>
+<p><strong>16.2</strong> <strong>Inactive Accounts:</strong> if you have not used your Account for <strong>3 years</strong>, we may delete it. We will notify you at least <strong>48 hours</strong> before deletion, and you can keep it by logging in.</p>
+<h2 id="how-we-protect-your-data">17. How we protect your data</h2>
+<p>We use reasonable security practices and procedures, including:</p>
+<ul>
+<li>encryption of data in transit (HTTPS/TLS) and at rest where supported;</li>
+<li>OTP-based login, and access controls that limit data to staff, Experts and partners who need it;</li>
+<li>masking of phone numbers and limited visibility of customer details for Experts and Delivery Partners where possible;</li>
+<li>logging and monitoring of access, regular backups, and security updates;</li>
+<li>confidentiality obligations for employees, Experts and service providers, and contracts with Data Processors;</li>
+<li>regular reviews of our security practices.</li>
+</ul>
+<p>No system is completely secure. Please keep your phone and OTP safe, and never share your OTP with anyone. tamiko staff, Experts and Delivery Partners will <strong>never</strong> ask for your OTP, except a delivery or visit OTP shown in your app at handover.</p>
+<h2 id="personal-data-breaches">18. Personal data breaches</h2>
+<p><strong>18.1</strong> If a personal data breach occurs, we will act quickly to contain it and reduce its impact.</p>
+<p><strong>18.2</strong> We will inform affected users <strong>without delay</strong>, in plain language, about what happened, the likely consequences, what we are doing about it, what you can do to protect yourself, and whom to contact.</p>
+<p><strong>18.3</strong> We will also report the breach to the <strong>Data Protection Board of India</strong>, and report cyber-security incidents to <strong>CERT-In</strong>, within the timelines required by law.</p>
+<h2 id="your-rights">19. Your rights</h2>
+<p>Under the DPDP Act, you have the right to:</p>
+<ul>
+<li><strong>Access information:</strong> a summary of the personal data we hold about you and the processing we do, the identities of other Data Fiduciaries and Data Processors we have shared it with and what was shared, and any other information required by law;</li>
+<li><strong>Correction and updating:</strong> to correct inaccurate or misleading data, complete incomplete data and update your data;</li>
+<li><strong>Erasure:</strong> to have your personal data deleted when it is no longer needed for the purpose or when you withdraw consent, unless we must keep it by law;</li>
+<li><strong>Withdraw consent:</strong> at any time, as easily as you gave it (section 21);</li>
+<li><strong>Grievance redressal:</strong> to complain to our Grievance Officer and get a response (section 30);</li>
+<li><strong>Nominate:</strong> to name another person to use your rights if you die or become unable to (section 22).</li>
+</ul>
+<h2 id="how-to-use-your-rights">20. How to use your rights</h2>
+<p><strong>20.1</strong> Many details can be updated directly in the app, under <strong>Account</strong>. For other requests, write to <strong><a href="mailto:support@tamiko.club">support@tamiko.club</a></strong> from your registered email, or contact us in the app, mentioning your registered mobile number and the right you want to use.</p>
+<p><strong>20.2</strong> We may ask you to verify your identity before acting on a request, to protect your data.</p>
+<p><strong>20.3</strong> We will acknowledge your request within <strong>48 hours</strong> and respond within <strong>15 days</strong>. Where a request is complex, we will tell you if we need more time, and in any case respond within the time allowed by law.</p>
+<p><strong>20.4</strong> Some requests may be limited where we must keep data by law, to resolve a dispute, or to prevent fraud. If we cannot fully meet a request, we will tell you why.</p>
+<p><strong>20.5</strong> If you are not satisfied with our response, you may complain to the <strong>Data Protection Board of India</strong>, after first using our grievance process.</p>
+<h2 id="withdrawing-consent">21. Withdrawing consent</h2>
+<p><strong>21.1</strong> You can withdraw any consent at any time, through the app settings, by replying STOP to promotional messages, or by writing to <a href="mailto:support@tamiko.club">support@tamiko.club</a>.</p>
+<p><strong>21.2</strong> Withdrawal does not affect processing done before it. After withdrawal, we will stop the processing based on that consent, and ask our Data Processors to stop too, within a reasonable time, unless the law requires or allows us to continue.</p>
+<p><strong>21.3</strong> If you withdraw consent needed for a service (for example, location for live tracking, or your beauty profile for personalised suggestions), that feature may stop working or work in a more limited way.</p>
+<h2 id="nominee">22. Nominee</h2>
+<p>You may nominate another individual to use your rights under the DPDP Act if you die or become unable to use them because of illness or incapacity. To nominate someone, or change or cancel a nomination, write to <a href="mailto:support@tamiko.club">support@tamiko.club</a> with the nominee’s name and contact details. We may ask for proof of identity, and for proof of death or incapacity when the nominee acts for you.</p>
+<h2 id="deleting-your-account">23. Deleting your Account</h2>
+<p><strong>23.1</strong> You can delete your Account in the app (<strong>Account → Delete account</strong>) or by writing to <a href="mailto:support@tamiko.club">support@tamiko.club</a>.</p>
+<p><strong>23.2</strong> Before deletion, open Orders, Bookings and refunds will be completed or cancelled.</p>
+<p><strong>23.3</strong> After deletion, we will delete or de-identify your personal data, except data we must keep by law (such as invoices and tax records), data needed to resolve open disputes, or data needed to prevent fraud. Reviews you posted will be removed or shown without your name.</p>
+<p><strong>23.4</strong> Unused Points and promotional tamiko Cash lapse on deletion. tamiko Cash received as a refund of money you paid will be transferred to your bank account or UPI ID before the Account is closed.</p>
+<h2 id="children">24. Children</h2>
+<p><strong>24.1</strong> The Platform is meant for people aged <strong>18 and above</strong>. We do not knowingly collect personal data from children, and we do not track, profile or show targeted advertising to children.</p>
+<p><strong>24.2</strong> Before processing any child’s personal data, we would obtain the verifiable consent of a parent or lawful guardian, as required by the DPDP Act. If you believe a child has given us personal data, write to <a href="mailto:support@tamiko.club">support@tamiko.club</a> and we will delete it.</p>
+<p><strong>24.3</strong> An adult may buy products for a family member through their own Account. The adult is responsible for any personal data they share about that person.</p>
+<h2 id="your-duties">25. Your duties</h2>
+<p>Under Section 15 of the DPDP Act, when using your rights and the Platform, you must:</p>
+<ul>
+<li>give accurate information and not impersonate anyone;</li>
+<li>not hide important information when giving personal data for a document, ID or proof;</li>
+<li>not file a false or frivolous grievance or complaint;</li>
+<li>give only information that can be verified, when asking for correction or erasure.</li>
+</ul>
+<h2 id="brand-partners-experts-and-delivery-partners">26. Brand partners, Experts and Delivery Partners</h2>
+<p><strong>26.1</strong> We process personal data of Brand contacts, Experts and Delivery Partners for onboarding, identity and background verification, training, scheduling, payouts, performance, safety and legal compliance.</p>
+<p><strong>26.2</strong> These are covered by separate notices or contracts shared at onboarding. For questions, Brand partners can write to <a href="mailto:partner@tamiko.club">partner@tamiko.club</a>, and Experts and Delivery Partners can write to <a href="mailto:support@tamiko.club">support@tamiko.club</a>.</p>
+<h2 id="job-applicants">27. Job applicants</h2>
+<p>If you apply for a job or internship at tamiko, we process your CV, contact details, education, work history and interview notes to assess your application. We keep this for up to <strong>1 year</strong> after the hiring decision, unless you agree to be considered for future roles or you join us.</p>
+<h2 id="third-party-links-and-services">28. Third-party links and services</h2>
+<p>The Platform may link to third-party websites, apps and services, such as Brand websites, social media, payment pages and maps. We are not responsible for their privacy practices. Please read their privacy policies before sharing personal data with them.</p>
+<h2 id="changes-to-this-policy">29. Changes to this policy</h2>
+<p><strong>29.1</strong> We may update this policy to reflect changes in our services, technology or the law. The latest version will always be on the Platform with its “Last updated” date.</p>
+<p><strong>29.2</strong> For material changes, we will notify you through the app, email or WhatsApp before they take effect. If a change needs your fresh consent, we will ask for it.</p>
+<h2 id="grievance-officer-and-contact">30. Grievance Officer and contact</h2>
+<p><strong>30.1</strong> In line with the Information Technology Act, 2000 and the rules made under it, the DPDP Act and Rules, and the Consumer Protection (E-Commerce) Rules, 2020, our Grievance Officer, who also answers questions about the processing of your personal data, is:</p>
+<div class="note-box griev"><ul>
+<li><strong>Name:</strong> Priyanshu Jain</li>
+<li><strong>Designation:</strong> Co-Founder and Grievance Officer</li>
+<li><strong>Address:</strong> Tamiko Technologies Private Limited, 3rd Floor, Landmark Cyber Park, Sector 67, Gurugram, Haryana 122002</li>
+<li><strong>Email:</strong> <a href="mailto:support@tamiko.club">support@tamiko.club</a></li>
+<li><strong>Phone:</strong> <a href="tel:+918287790134">+91 82877 90134</a></li>
+<li><strong>Hours:</strong> Monday to Saturday, 10 AM – 6 PM</li>
+</ul></div>
+<p><strong>30.2</strong> Please include your name, registered mobile number and a description of your concern. We will <strong>acknowledge your grievance within 48 hours</strong> and aim to <strong>resolve it within 15 days</strong>, and in any case within the time required by law.</p>
+<p><strong>30.3</strong> If you are not satisfied with our response, you may file a complaint with the <strong>Data Protection Board of India</strong>.</p>
+<p><strong>30.4</strong> For anything else, write to <a href="mailto:support@tamiko.club">support@tamiko.club</a>.</p>
         <a class="back" href="/">← Back to home</a>
       </article></div></section>
 
@@ -166,20 +617,20 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="wordmark" href="/" aria-label="Tamiko home"><img src="logo-white.svg" alt="Tamiko" width="140" height="34"></a>
+        <a class="wordmark" href="/" aria-label="tamiko home"><img src="logo-white.svg" alt="tamiko" width="140" height="34"></a>
         <p class="foot-tag">Beauty and personal care, tried at home before you buy.</p>
         <address class="foot-addr"><span>Office</span>Tamiko Technologies Private Limited<br>3rd Floor, Landmark Cyber Park, Sector 67, Gurugram, Haryana 122002</address>
-        <div class="stores stores-foot"><span class="store" aria-label="Tamiko on the App Store, coming soon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span class="store-txt"><small>Tamiko on the</small><b>App Store</b></span><em class="soon">Coming soon</em></span><span class="store" aria-label="Tamiko on Google Play, coming soon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" stroke-linejoin="round"/></svg><span class="store-txt"><small>Tamiko on</small><b>Google Play</b></span><em class="soon">Coming soon</em></span></div>
+        <div class="stores stores-foot"><span class="store" aria-label="tamiko on the App Store, coming soon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span class="store-txt"><small>tamiko on the</small><b>App Store</b></span><em class="soon">Coming soon</em></span><span class="store" aria-label="tamiko on Google Play, coming soon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" stroke-linejoin="round"/></svg><span class="store-txt"><small>tamiko on</small><b>Google Play</b></span><em class="soon">Coming soon</em></span></div>
       </div>
-      <div><h4>Tamiko</h4><ul><li><a href="/how-it-works">How it works</a></li><li><a href="/experts">Our experts</a></li><li><a href="/faq">FAQ</a></li><li><a href="/team">Team</a></li><li><a href="/join">Join the Tamiko Club</a></li><li><a href="mailto:support@tamiko.club">support@<wbr>tamiko.club</a></li></ul></div>
+      <div><h4><span class="tk">tamiko</span></h4><ul><li><a href="/how-it-works">How it works</a></li><li><a href="/experts">Our experts</a></li><li><a href="/faq">FAQ</a></li><li><a href="/team">Team</a></li><li><a href="/join">Join the tamiko Club</a></li><li><a href="mailto:support@tamiko.club">support@<wbr>tamiko.club</a></li></ul></div>
       <div><h4>Work with us</h4><ul><li><a href="/brands">For brands</a></li><li><a href="mailto:partner@tamiko.club">partner@<wbr>tamiko.club</a></li><li><a href="/experts#apply">Become an expert</a></li><li><a href="mailto:hr@tamiko.club">hr@<wbr>tamiko.club</a></li></ul></div>
       <div><h4>Legal</h4><ul><li><a href="/privacy">Privacy policy</a></li><li><a href="/terms">Terms of service</a></li></ul></div>
-      <div class="follow"><h4>Follow us <em>@tamiko.club</em></h4><div class="socs"><a class="soc" href="https://www.instagram.com/tamiko.club" target="_blank" rel="noopener" aria-label="Tamiko on Instagram"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.facebook.com/tamiko.club" target="_blank" rel="noopener" aria-label="Tamiko on Facebook"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a><a class="soc" href="https://www.linkedin.com/company/tamikoclub" target="_blank" rel="noopener" aria-label="Tamiko on LinkedIn"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M5.3 8.6h3v10.2h-3zM6.8 3.9a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10.2 8.6h2.9V10h.04c.4-.76 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7v5.7h-3v-5c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5.1h-3z"/></svg></a></div></div>
+      <div class="follow"><h4>Follow us <em>@tamiko.club</em></h4><div class="socs"><a class="soc" href="https://www.instagram.com/tamiko.club" target="_blank" rel="noopener" aria-label="tamiko on Instagram"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.facebook.com/tamiko.club" target="_blank" rel="noopener" aria-label="tamiko on Facebook"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21z"/></svg></a><a class="soc" href="https://www.linkedin.com/company/tamikoclub" target="_blank" rel="noopener" aria-label="tamiko on LinkedIn"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M5.3 8.6h3v10.2h-3zM6.8 3.9a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10.2 8.6h2.9V10h.04c.4-.76 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7v5.7h-3v-5c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5.1h-3z"/></svg></a></div></div>
     </div>
     <div class="foot-base"><span>© 2026 Tamiko Technologies Private Limited. All rights reserved.</span><span>Try first. Buy once. Love it for real.</span></div>
   </div>
 </footer>
-<script src="site.js?v=c0d15171"></script>
+<script src="site.js?v=8eae5bcb"></script>
 <script>
 (() => { const L=[...document.querySelectorAll('.toc a')], S=L.map(a=>document.querySelector(a.getAttribute('href')));
   const on=()=>{let i=0;S.forEach((s,k)=>{if(s&&s.getBoundingClientRect().top<140)i=k});L.forEach((a,k)=>a.classList.toggle('on',k===i))};

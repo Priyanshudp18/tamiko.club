@@ -1,4 +1,4 @@
-/* Tamiko — shared behaviour */
+/* tamiko — shared behaviour */
 (() => {
   /* Paste a form backend URL here (Formspree, Google Apps Script, or your own API) to collect submissions directly.
      Leave empty and forms open the visitor's email app addressed to support@tamiko.club instead. */
@@ -94,7 +94,7 @@
         return;
       }
       const lines = Object.entries(data).filter(([k]) => !["source", "at", "form"].includes(k)).map(([k, v]) => `${k[0].toUpperCase() + k.slice(1)}: ${v}`);
-      const subj = { waitlist: "Tamiko Club waitlist", expert: "Expert application", brand: "Brand partnership" }[kind] || "Hello Tamiko";
+      const subj = { waitlist: "tamiko Club waitlist", expert: "Expert application", brand: "Brand partnership" }[kind] || "Hello tamiko";
       location.href = `mailto:${CONTACT}?subject=${encodeURIComponent(subj + (data.name ? ": " + data.name : ""))}&body=${encodeURIComponent(lines.join("\n"))}`;
       show(`Your email app should open with these details. Press send and you're done. If nothing opened, write to ${CONTACT}.`);
     });
