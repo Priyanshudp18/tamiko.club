@@ -12,6 +12,7 @@
  */
 const OLD_SHEET_ID = "1whDOrv2je3rJJuOl6iCIeWxx1sWlDwUPWWhi5dekNNk";
 const NOTIFY_EMAIL = "support@tamiko.club";
+const NOTIFY = { waitlist: "support@tamiko.club", expert: "hr@tamiko.club", brand: "partner@tamiko.club" };
 
 const TABS = {
   waitlist: ["Received at", "Name", "Phone", "Email", "Area", "Interests", "Brands", "Source"],
@@ -63,7 +64,7 @@ function doPost(e) {
 
     const lines = TABS[kind].map((h, i) => `${h}: ${row[i]}`).join("\n");
     MailApp.sendEmail({
-      to: NOTIFY_EMAIL,
+      to: NOTIFY[kind] || NOTIFY_EMAIL,
       subject: `New ${TITLES[kind].replace(/s$/, "")}: ${data.name || data.brand || "website form"}`,
       body: `${lines}\n\nAll entries: ${ss.getUrl()}`,
     });

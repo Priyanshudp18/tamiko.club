@@ -68,6 +68,7 @@ a { color: inherit; }
 .nav a { text-decoration: none; font-size: .95rem; font-weight: 500; color: var(--muted); padding: 8px 14px; border-radius: 999px; transition: color .25s, background .25s; }
 .nav a:hover { color: var(--ink); background: var(--paper-2); }
 .nav a[aria-current="page"] { color: var(--ink); background: var(--rose-soft); }
+.nav a.nav-join { display: none; }
 .menu-btn { display: none; margin-left: auto; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: transparent; cursor: pointer; position: relative; }
 .menu-btn span, .menu-btn span::before, .menu-btn span::after { content: ""; position: absolute; left: 50%; width: 18px; height: 1.5px; background: var(--ink); transform: translateX(-50%); transition: transform .35s var(--ease), opacity .2s; }
 .menu-btn span { top: 50%; }
@@ -256,6 +257,10 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 @media (max-width: 640px) {
   .grid-3, .row2 { grid-template-columns: 1fr; }
   .head-row > .btn { display: none; }
+  .head-row > .btn-line { display: inline-flex; order: 2; margin-left: auto; }
+  .head-row > .menu-btn { order: 3; margin-left: 0; }
+  .head-row { gap: 12px; }
+  .nav a.nav-join { display: block; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }

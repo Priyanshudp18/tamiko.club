@@ -67,7 +67,7 @@
   /* forms */
   document.querySelectorAll("form[data-form]").forEach((form) => {
     const kind = form.getAttribute("data-form");
-    const CONTACT = kind === "brand" ? "partner@tamiko.club" : SUPPORT;
+    const CONTACT = kind === "brand" ? "partner@tamiko.club" : kind === "expert" ? "hr@tamiko.club" : SUPPORT;
     const msg = form.querySelector(".form-msg"), btn = form.querySelector("button[type=submit]");
     const show = (t, err) => { msg.textContent = t; msg.hidden = false; msg.classList.toggle("err", !!err); };
     form.addEventListener("submit", async (e) => {
